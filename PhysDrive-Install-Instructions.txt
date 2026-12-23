@@ -1,0 +1,82 @@
+PHYSDRIVE (BETA) - HOW TO DOWNLOAD AND INSTALL THE APK (ANDROID)
+================================================================
+
+PhysDrive is a soft-body driving and crash simulator.
+This guide shows how to download the Android app (APK file) from GitHub
+and install it on your phone.
+
+Requirements
+------------
+- An Android phone (the steps below were written for Chrome).
+- Some free storage space (the APK file is about 11 MB).
+- An internet connection for the download.
+
+
+PART 1 - DOWNLOAD THE APK FROM GITHUB
+-------------------------------------
+
+Option A - Download from the repository page
+
+1. Open the PhysDrive GitHub repository in your browser.
+2. In the list of files, tap the file ending in ".apk"
+   (for example: PhysDrive Beta_1.apk).
+3. On the file page you will see "View raw" (in Portuguese: "Ver texto
+   bruto"). Tap it. The download starts.
+   - GitHub may say it cannot display such a large file. That is normal.
+     The "View raw" link still downloads it.
+4. If a page opens instead of a download, go back, press and hold the
+   "View raw" link, and choose "Download link".
+5. Another way: tap the three dots (...) next to the "Code" and "Blame"
+   buttons and choose "Download".
+6. If Chrome warns that "this type of file can harm your device", tap
+   "Download anyway" (or "Keep"). This warning appears for every APK
+   that does not come from the Play Store.
+
+Option B - Download from the Releases page (if the developer published one)
+
+1. Open the repository and tap "Releases" (on the right side of the
+   page, or in the menu).
+2. Under "Assets", tap the ".apk" file. The download starts.
+
+
+PART 2 - INSTALL THE APP
+------------------------
+
+1. When the download finishes, tap the notification, or open your
+   file manager app ("My Files" / "Files") and go to the "Downloads"
+   folder.
+2. Tap the APK file.
+3. Android will ask for permission to install apps from this source.
+   Tap "Settings" and turn on "Allow from this source" (or "Install
+   unknown apps") for the browser you used (for example, Chrome).
+4. Go back and tap the APK file again, then tap "Install".
+5. If Google Play Protect shows a warning, tap "More details" and then
+   "Install anyway".
+6. When it finishes, tap "Open", or find the PhysDrive icon on your
+   home screen or in your app list.
+
+
+TROUBLESHOOTING
+---------------
+
+- "App not installed": delete any older PhysDrive version from your
+  phone and try again. If the new file was signed with a different
+  key than the old one, Android will not update it - uninstall first.
+- The file does not appear in Downloads: open your browser's menu and
+  choose "Downloads" to see where it was saved.
+- The install button is gray: turn on "Install unknown apps" for your
+  browser, as described in Part 2, step 3.
+- Slow or choppy game: close other apps, lower the graphics quality in
+  the game settings, and make sure battery saver mode is off.
+
+
+NOTES
+-----
+
+- This is a BETA version. You may find bugs.
+- Only download the APK from the official PhysDrive repository.
+  APK files from other sources may not be safe.
+- You can remove the app at any time like any other app (press and
+  hold the icon, then choose "Uninstall").
+
+PhysDrive Beta - version 1.0.9
